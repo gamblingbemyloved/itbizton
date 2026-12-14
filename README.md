@@ -1,11 +1,14 @@
 # IT-biztonság és megtévesztési technikák
 
-A projekt munkáját megkezdtem.
+Egyéni indítású projektfeladat (folyamatban).
 
-## Eddigi elkészült elemek
-- `password_generator.py`: `secrets` modult használó jelszógeneráló program (min. 12 karakter, választható karakterkészletek, hibakezelés)
-- `docs/tesztesetek.md`: a jelszógeneráló program tesztesetei
+## Tartalom és eddigi elkészült részek
+- `password_generator.py`: jelszógeneráló program Pythonban (`secrets` modul, min. 12 karakter, választható karakterkészletek, hibakezelés)
+- `web/index.html` és `web/style.css`: reszponzív alapváz HTML5, CSS és Bootstrap segítségével (kezdőlap, jelszóbiztonság, 5 megtévesztési technika, jelszógenerátor rész)
+- `docs/tesztesetek.md`: lefuttatott tesztesetek és eredmények
+- `docs/munkanaplo.md`: munkanapló és TKM-táblázat
+- `docs/forrasok.md`: felhasznált szakmai források
 
-## Futtatás
+## Jelszógenerátor futtatása
 ```bash
 python password_generator.py
