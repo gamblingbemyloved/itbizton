@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT-biztonság és megtévesztési technikák</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="bg-dark text-white py-3 sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark container">
+        <a class="navbar-brand fw-bold" href="#kezdolap">IT-Biztonság</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menü megnyitása">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#kezdolap">Kezdőlap</a></li>
+            <li class="nav-item"><a class="nav-link" href="#jelszobiztonsag">Jelszóbiztonság</a></li>
+            <li class="nav-item"><a class="nav-link" href="#megtevesztes">Megtévesztés és védekezés</a></li>
+            <li class="nav-item"><a class="nav-link" href="#generator">Jelszógenerátor</a></li>
+        </ul>
+        </div>
+    </nav>
+    </header>
+
+<main class="container my-4">
+    <section id="kezdolap" class="p-4 p-md-5 mb-4 rounded bg-light border">
+    <h1 class="display-6 fw-bold">IT-biztonság és megtévesztési technikák</h1>
+    <p class="lead mt-2">
+        Közérthető útmutató az erős jelszavakhoz, a social engineering támadások felismeréséhez és a gyakorlati védekezéshez.
+    </p>
+    <a href="#generator" class="btn btn-primary mt-2">Ugrás a jelszógenerátorhoz</a>
+    </section>
+
+    <section id="jelszobiztonsag" class="mb-5">
+    <h2 class="h3 mb-3">1. Jelszóbiztonság</h2>
+    <div class="row g-3">
+        <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+            <h3 class="h5 card-title">Erős jelszó ismérvei</h3>
+            <p class="card-text">Legalább 12–16 karakteres, kiszámíthatatlan, és kerüli a személyes adatokat vagy a gyakori jelszavakat.</p>
+            </div>
+        </div>
+        </div>
+        <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+            <h3 class="h5 card-title">Jelszókezelők</h3>
+            <p class="card-text">Minden fiókhoz egyedi, erős jelszót segítenek létrehozni és biztonságosan tárolni.</p>
+            </div>
+        </div>
+        </div>
+        <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+            <h3 class="h5 card-title">Többtényezős hitelesítés (MFA)</h3>
+            <p class="card-text">Akkor is extra védelmet ad, ha egy jelszó kiszivárogna vagy adathalászat áldozatává válna.</p>
+            </div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <section id="megtevesztes" class="mb-5">
+    <h2 class="h3 mb-3">2. Megtévesztés és védekezés</h2>
+    <p>
+        Az alábbi 5 technika bemutatása kizárólag a felismerés és a védekezés célját szolgálja.
+    </p>
+
+    <div class="accordion" id="socialEngAccordion">
+        <div class="accordion-item">
+        <h3 class="accordion-header" id="headingOne">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+            1. Adathalászat (phishing)
+            </button>
+        </h3>
+        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#socialEngAccordion">
+            <div class="accordion-body">
+            <p><strong>Működése:</strong> A támadó megbízhatónak tűnő e-maillel vagy hamis bejelentkezőoldallal próbálja megszerezni a jelszót vagy bankkártyaadatot.</p>
+            <p><strong>Példa:</strong> Sürgős „fiókfelfüggesztésről” szóló üzenet egy gyanúsan hasonló, de hamis webcímre mutató linkkel.</p>
+            <p><strong>Felismerés jelei:</strong> Sürgetés, általános megszólítás, eltérő vagy elírt domainnév, váratlan melléklet vagy link.</p>
+            <p class="mb-0"><strong>Védekezés:</strong> Mindig ellenőrizd a feladó és az URL címét, ne kattints gyanús linkre, és használj MFA-t.</p>
+            </div>
+        </div>
+        </div>
+
+        <div class="accordion-item">
+        <h3 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+            2. SMS-es adathalászat (smishing)
+            </button>
+        </h3>
+        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#socialEngAccordion">
+            <div class="accordion-body">
+            <p><strong>Működése:</strong> SMS-ben küldött megtévesztő üzenet, amely hamis oldalra vagy kártevőre irányítja a címzettet.</p>
+            <p><strong>Példa:</strong> „Sikertelen csomagkézbesítés” címen érkező SMS fizetést vagy adatfrissítést kérő hivatkozással.</p>
+            <p><strong>Felismerés jelei:</strong> Ismeretlen szám, rövidített vagy furcsa link, azonnali fizetést sürgető hangnem.</p>
+            <p class="mb-0"><strong>Védekezés:</strong> Ne nyisd meg az SMS-ben kapott linket, hanem a hivatalos alkalmazásban vagy beírt hivatalos oldalon ellenőrizd az ügyet.</p>
+            </div>
+        </div>
+        </div>
+
+        <div class="accordion-item">
+        <h3 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+            3. Telefonos csalás (vishing)
+            </button>
+        </h3>
+        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#socialEngAccordion">
+            <div class="accordion-body">
+            <p><strong>Működése:</strong> A hívó banki, hatósági vagy ügyfélszolgálati munkatársnak adja ki magát, és bizalomra vagy félelemre építve kér adatot.</p>
+            <p><strong>Példa:</strong> Állítólagos gyanús utalás kivizsgálására hivatkozva belépési vagy kártyaadatokat kér a hívó.</p>
+            <p><strong>Felismerés jelei:</strong> Nyomásgyakorlás, titoktartásra kérés, vagy azonnali átutalás/adatmegadás sürgetése.</p>
+            <p class="mb-0"><strong>Védekezés:</strong> Soha ne adj ki jelszót, PIN-kódot, bankkártyaadatot vagy hitelesítőkódot telefonon; bontsd a hívást, és hívd vissza a hivatalos számot.</p>
+            </div>
+        </div>
+        </div>
+
+        <div class="accordion-item">
+        <h3 class="accordion-header" id="headingFour">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+            4. Hamis technikai támogatás
+            </button>
+        </h3>
+        <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#socialEngAccordion">
+            <div class="accordion-body">
+            <p><strong>Működése:</strong> A támadó rendszergazdának vagy támogatásnak tetteti magát, és hibára hivatkozva távoli elérést vagy programtelepítést kér.</p>
+            <p><strong>Példa:</strong> Felugró üzenet vagy hívás, amely szerint „fertőzött a gép”, és távvezérlő szoftver letöltésére kér.</p>
+            <p><strong>Felismerés jelei:</strong> Váratlan megkeresés, pánikkeltő hibajelzés, ismeretlen program telepítésének kérése.</p>
+            <p class="mb-0"><strong>Védekezés:</strong> Ne adj távoli hozzáférést kéretlen jelentkezőnek, és csak hivatalos, ellenőrzött csatornán kérj segítséget.</p>
+            </div>
+        </div>
+        </div>
+
+        <div class="accordion-item">
+        <h3 class="accordion-header" id="headingFive">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+            5. Jóváhagyás-bombázás (MFA fatigue)
+            </button>
+        </h3>
+        <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#socialEngAccordion">
+            <div class="accordion-body">
+            <p><strong>Működése:</strong> A támadó a már megszerzett jelszóval sorozatos kétlépcsős jóváhagyási értesítéseket indít, hogy kifárassza a felhasználót.</p>
+            <p><strong>Példa:</strong> Éjszaka vagy munka közben egymás után érkeznek a telefonra a belépés-jóváhagyó értesítések.</p>
+            <p><strong>Felismerés jelei:</strong> Szokatlan időpontban érkező vagy tömeges hitelesítési kérések, amelyeket nem te kezdeményeztél.</p>
+            <p class="mb-0"><strong>Védekezés:</strong> Soha ne nyomj elfogadást olyan kérésre, amit nem te indítottál; utasítsd el, változtass jelszót, és használj számegyeztetéses vagy hardveres MFA-t.</p>
+            </div>
+        </div>
+        </div>
+    </div>
+    </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+    <div class="container">
+        <small>IT-biztonság projekt – alapváz (HTML5, CSS, Bootstrap)</small>
+    </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
