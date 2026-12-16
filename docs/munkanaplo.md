@@ -25,3 +25,8 @@
 - **Elvégzett feladatok:** A `web/index.html` Jelszóbiztonság részének kibővítése az erős jelszó ismérveivel, a jelszókezelők előnyeivel, a többtényezős hitelesítés (MFA) működésével és egy gyakorlati biztonsági tippel.
 - **Talált hibák és megoldások:** Hibát nem találtam a szerkesztés során.
 - **Következő lépés:** A módosítások feltöltése GitHubra, majd a dokumentáció/prezentáció következő lépése.
+
+## 5. bejegyzés – A README.md teljes frissítése
+- **Elvégzett feladatok:** A gyökérben lévő `README.md` frissítése a projektstruktúra, a futtatási útmutató, a feldolgozott témák összefoglalója, a szakmai források és a biztonsági megjegyzés feltüntetésével.
+- **Talált hibák és megoldások:** Hibát nem találtam a frissítés során.
+- **Következő lépés:** A még hiányzó záró teendők (oktatói egyeztetés, TKM-táblázat *Megtanultam* oszlopa, prezentáció) áttekintése és lezárása.
