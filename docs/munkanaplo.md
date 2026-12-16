@@ -20,3 +20,8 @@
 - **Elvégzett feladatok:** A `web/index.html` frissítése az 5 megtévesztési technikával (phishing, smishing, vishing, hamis technikai támogatás, MFA fatigue) és a jelszógenerátor bemutató részével (`web/img/generator-futtatas.png` képpel, `alt` szöveggel, forrásmegjelöléssel és kódlinkkel); az oldal ellenőrzése böngésző fejlesztői eszközzel mobil, táblagép és asztali nézetben.
 - **Talált hibák és megoldások:** Hibát nem találtam a reszponzív nézet és a navigáció ellenőrzése során.
 - **Következő lépés:** A jelszóbiztonság rész részletesebb bővítése és a változtatások feltöltése GitHubra.
+
+## 4. bejegyzés – Jelszóbiztonság szekció részletes bővítése
+- **Elvégzett feladatok:** A `web/index.html` Jelszóbiztonság részének kibővítése az erős jelszó ismérveivel, a jelszókezelők előnyeivel, a többtényezős hitelesítés (MFA) működésével és egy gyakorlati biztonsági tippel.
+- **Talált hibák és megoldások:** Hibát nem találtam a szerkesztés során.
+- **Következő lépés:** A módosítások feltöltése GitHubra, majd a dokumentáció/prezentáció következő lépése.

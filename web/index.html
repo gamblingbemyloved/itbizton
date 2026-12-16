@@ -34,33 +34,55 @@
     <a href="#generator" class="btn btn-primary mt-2">Ugrás a jelszógenerátorhoz</a>
     </section>
 
-    <section id="jelszobiztonsag" class="mb-5">
+<section id="jelszobiztonsag" class="mb-5">
     <h2 class="h3 mb-3">1. Jelszóbiztonság</h2>
-    <div class="row g-3">
+    <p>
+        A fiókjaink védelmének első lépése a kiszámíthatatlan, fiókonként egyedi jelszó, amelyet többtényezős hitelesítéssel (MFA) erősítünk meg.
+    </p>
+
+    <div class="row g-3 mb-3">
         <div class="col-md-4">
         <div class="card h-100">
             <div class="card-body">
             <h3 class="h5 card-title">Erős jelszó ismérvei</h3>
-            <p class="card-text">Legalább 12–16 karakteres, kiszámíthatatlan, és kerüli a személyes adatokat vagy a gyakori jelszavakat.</p>
+            <ul class="mb-0">
+                <li><strong>Hossz:</strong> legalább 12–16 karakter (a hossz jelentősen növeli a feltörési időt).</li>
+                <li><strong>Kiszámíthatatlanság:</strong> ne tartalmazzon név, születési dátum, lakcím vagy szótári szavakat.</li>
+                <li><strong>Egyediség:</strong> különböző szolgáltatásokhoz ne használj azonos jelszót.</li>
+            </ul>
             </div>
         </div>
         </div>
+
         <div class="col-md-4">
         <div class="card h-100">
             <div class="card-body">
             <h3 class="h5 card-title">Jelszókezelők</h3>
-            <p class="card-text">Minden fiókhoz egyedi, erős jelszót segítenek létrehozni és biztonságosan tárolni.</p>
+            <ul class="mb-0">
+                <li>Titkosított széfben tárolják a jelszavakat, így elég egyetlen erős mesterjelszót megjegyezni.</li>
+                <li>Segítenek erős, véletlenszerű jelszavakat generálni és automatikusan kitölteni.</li>
+                <li>Csökkentik a jelszó-újrahasznosítás kockázatát.</li>
+            </ul>
             </div>
         </div>
         </div>
+
         <div class="col-md-4">
         <div class="card h-100">
             <div class="card-body">
             <h3 class="h5 card-title">Többtényezős hitelesítés (MFA)</h3>
-            <p class="card-text">Akkor is extra védelmet ad, ha egy jelszó kiszivárogna vagy adathalászat áldozatává válna.</p>
+            <ul class="mb-0">
+                <li>A jelszó mellett egy második (vagy harmadik) tényezőt is kér (pl. hitelesítő alkalmazás, kulcs).</li>
+                <li>Ha a jelszó kiszivárog, a támadó önmagában még nehezebben fér hozzá a fiókhoz.</li>
+                <li>Lehetőleg kerüld a gyengébb megoldásokat, ahol van erősebb lehetőség (pl. hitelesítő app vagy hardverkulcs).</li>
+            </ul>
             </div>
         </div>
         </div>
+    </div>
+
+    <div class="alert alert-info mb-0" role="alert">
+        <strong>Gyakorlati tipp:</strong> A jelszót soha ne oszd meg másokkal, ne mentsd el nem megbízható gépen, és gyanús belépési értesítés esetén azonnal cseréld le.
     </div>
     </section>
 
