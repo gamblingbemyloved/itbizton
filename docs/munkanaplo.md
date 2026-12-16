@@ -5,10 +5,10 @@
 - **Talált hibák és megoldások:** Hibás (nem szám) és túl rövid (< 12) hossz, valamint üres karakterkészlet esetén a program visszakérdez és nem omlik össze.
 - **Következő lépés:** GitHub-tárhely beállítása és/vagy a HTML5 + Bootstrap weboldal vázának elkészítése.
 
-## TKM-táblázat (kezdeti)
+## TKM-táblázat
 - **Tudom:** Alapszinten ismerem a Python alapjait és a biztonságosabb jelszavak fontosságát.
 - **Kíváncsi vagyok:** Hogyan működnek a gyakorlatban a megtévesztési technikák, és hogyan épül fel egy jól reszponzív Bootstrap oldal.
-- **Megtanultam:** *(A projekt végén töltöm ki.)*
+- **Megtanultam:** Biztonságos jelszógenerálást készítettem Pythonban a `secrets` modul használatával (legalább 12 karakteres hossz, választható karakterkészletek, hibakezelés és tesztesetek); áttekintettem a jelszóbiztonság (erős jelszó ismérvei, jelszókezelők, MFA) és az 5 megtévesztési technika (phishing, smishing, vishing, hamis technikai támogatás, MFA fatigue) felismerési jeleit és védekezési módjait; reszponzív weboldalt építettem HTML5, CSS és Bootstrap v5.3 segítségével képekkel (`alt` szöveggel és forrásmegjelöléssel) és böngészős nézetellenőrzéssel; valamint gyakoroltam a Git/GitHub munkafolyamatot (`add`, `commit`, `push`, `README.md` és munkanapló vezetése).
 
 ## 2. bejegyzés – GitHub feltöltés, weboldal-alapváz és 5 megtévesztési technika
 - **Elvégzett feladatok:** GitHub-tárhely beállítása és első feltöltés; `web/index.html` és `web/style.css` elkészítése Bootstrap segítségével; 5 social engineering technika (phishing, smishing, vishing, hamis technikai támogatás, MFA fatigue) felvétele; forrásjegyzék és `README.md` frissítése.
@@ -34,3 +34,8 @@
 - **Elvégzett feladatok:** A csapattag (`szabogergely69420`) felvétele a `README.md` fájlba a `gamblingbemyloved` GitHub-fiók mellé, a közös munka és feladatmegosztás alapjainak rögzítése.
 - **Talált hibák és megoldások:** Hibát nem találtam a szerkesztés során.
 - **Következő lépés:** A társ GitHub-hozzáférésének (`Collaborator`) beállítása, az oktatói egyeztetés, a TKM-táblázat *Megtanultam* részének kitöltése és a záró prezentáció összeállítása.
+
+## 7. bejegyzés – TKM-táblázat *Megtanultam* részének kitöltése
+- **Elvégzett feladatok:** A TKM-táblázat *Megtanultam* részének kitöltése a Python jelszógenerátor, a jelszóbiztonság és az 5 megtévesztési technika, a reszponzív Bootstrap weboldal, valamint a Git/GitHub dokumentáció tapasztalatai alapján.
+- **Talált hibák és megoldások:** Hibát nem találtam a kitöltés során.
+- **Következő lépés:** A prezentáció vázlatának összeállítása és a záró előadásra való felkészülés.
