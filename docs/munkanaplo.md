@@ -15,3 +15,8 @@
 - **Elvégzett feladatok:** GitHub-tárhely beállítása és első feltöltés; `web/index.html` és `web/style.css` elkészítése Bootstrap segítségével; 5 social engineering technika (phishing, smishing, vishing, hamis technikai támogatás, MFA fatigue) felvétele; forrásjegyzék és `README.md` frissítése.
 - **Talált hibák és megoldások:** A `git commit` elsőre a szerzői név és e-mail hiánya miatt állt meg, a `git config` beállítása és a megfelelő `remote` beállítása után sikeresen feltöltődött a `main` ág.
 - **Következő lépés:** A weboldal finomítása (képek `alt` szöveggel és forrásmegjelöléssel, mobil/tablet/asztali ellenőrzés) és a további commitok feltöltése.
+
+## 3. bejegyzés – Megtévesztési technikák, jelszógenerátor szekció és reszponzivitás-ellenőrzés
+- **Elvégzett feladatok:** A `web/index.html` frissítése az 5 megtévesztési technikával (phishing, smishing, vishing, hamis technikai támogatás, MFA fatigue) és a jelszógenerátor bemutató részével (`web/img/generator-futtatas.png` képpel, `alt` szöveggel, forrásmegjelöléssel és kódlinkkel); az oldal ellenőrzése böngésző fejlesztői eszközzel mobil, táblagép és asztali nézetben.
+- **Talált hibák és megoldások:** Hibát nem találtam a reszponzív nézet és a navigáció ellenőrzése során.
+- **Következő lépés:** A jelszóbiztonság rész részletesebb bővítése és a változtatások feltöltése GitHubra.
